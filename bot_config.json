@@ -1,0 +1,10 @@
+{
+  "use_proxies": true,
+  "max_checks_per_user": 1000,
+  "auto_validate_proxies": true,
+  "validation_interval": 300,
+  "notify_owner_on_error": true,
+  "log_channel_id": "-1002501233185",
+  "owner_id": 6439657046,
+  "last_updated": "2025-09-02T22:40:23.137005"
+}
